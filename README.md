@@ -1,6 +1,6 @@
 # Ahşiv pages
 
-The public pages of Ahşiv, an iPhone app for tradespeople: the privacy policy and the support page, each in Turkish and English. GitHub Pages publishes them from the `main` branch, and App Store Connect links to them.
+The public pages of Ahşiv, an iPhone and iPad app for tradespeople: the privacy policy and the support page, each in Turkish and English. GitHub Pages publishes them from the `main` branch, and App Store Connect links to them.
 
 | Page | For |
 |---|---|
